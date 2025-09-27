@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Portofilo - Aqshal</title>
+
+    <!--eksternal css-->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <!--Tailwind css-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="main-header flex flex-col md:flex-row items-center md:justify-between">
+        <!-- Logo Website -->
+        <div class="logo mb-4 md:mb-0"></div>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul class="flex h-[100%] items-center gap-[7px]">
+                <li><a class="border p-[8px] rounded border-white" href="#home">Home</a></li>
+                <li><a class="border p-[8px] rounded border-white" href="#profile">Profile</a></li>
+                <li><a class="border p-[8px] rounded border-white" href="#Products">Products</a></li>
+                <li><a class="border p-[8px] rounded border-white" href="#message-us">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <hr>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="min-h-[100vh] flex flex-col justify-center items-center relative items-center">
+            <h1 class="text-[36px] font-bold relative -top-20">
+                Welcome <span id="username"></span> to Dezux Predator
+            </h1>
+        </section>
+
+        <hr>
+
+        <!-- Profile Section -->
+        <section id="profile" class="min-h-[100vh] flex flex-col md:flex-row items-center px-6 md:px-10 gap-10">
+        <div class="flex-1 flex justify-center">
+            <img src="/img/LogoDezPre.png" alt="Logo DezPre" class="max-w-[250px] md:max-w-sm w-full h-auto">
+        </div>
+
+        <div class="flex-1 text-center md:text-left">
+            <p class="text-base md:text-lg leading-relaxed">
+                <span class="font-bold">Dezux Predator</span>, atau disingkat DezPre, adalah toko spesialis ikan predator eksotis 
+                yang berdiri dari semangat dan cinta terhadap dunia akuarium. Kami hadir sebagai tempat terbaik untuk Anda 
+                yang mencari ikan predator berkualitas premium, mulai dari Arwana Super Red, Oscar Albino, hingga Channa 
+                Maru Yellow Sentarum dan spesies langka lainnya.
+                <br><br>
+                Kami percaya bahwa memelihara ikan predator bukan sekadar hobi, tapi juga bentuk seni dan gaya hidup. 
+                Karena itu, setiap ikan yang kami jual adalah hasil seleksi ketat, dirawat dengan standar tinggi, dan siap 
+                menghiasi akuarium Anda dengan karakter yang kuat dan menawan.
+            </p>
+         </div>
+        </section>
+
+
+        <hr>
+
+        <!-- Products Section -->
+        <section id="Products" class="min-h-[100vh] px-6 md:px-10 py-10 pt-60">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 text-center">
+        <!-- Produk 1 -->
+        <div>
+        <img src="img/beranda.awn.png" alt="Arwarna Super Red" class="w-50 h-50 mx-auto object-cover rounded-lg">
+        <h2 class="text-xl font-bold mt-4">Arwarna Super Red</h2>
+        <p class="text-gray-700 mt-2">
+            Sang legenda dari perairan Kalimantan. Arwana ini punya warna merah menyala yang elegan dan berwibawa.
+        </p>
+        </div>
+
+        <!-- Produk 2 -->
+        <div>
+        <img src="img/Beranda.c.png" alt="Channa Barca" class="w-50 h-50 mx-auto object-cover rounded-lg">
+        <h2 class="text-xl font-bold mt-4">Channa Barca</h2>
+        <p class="text-gray-700 mt-2">
+            Salah satu channa paling langka dan dicari di dunia. Berasal dari India Timur, ikan ini punya pola unik dengan warna biru-keunguan.
+        </p>
+        </div>
+
+        <!-- Produk 3 -->
+        <div>
+        <img src="img/Salinan dari beranda.o.png" alt="Oscar Tiger" class="w-50 h-50 mx-auto object-cover rounded-lg">
+        <h2 class="text-xl font-bold mt-4">Oscar Tiger</h2>
+        <p class="text-gray-700 mt-2">
+            Ikan cerdas dengan corak belang seperti harimau. Oscar Tiger interaktif dan responsif terhadap pemilik.
+        </p>
+        </div>
+        </div>
+        </section>
+
+
+
+        <hr>
+
+        <!-- Message Us Section -->
+        <section id="message-us" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <h2 class="text-[30px] font-bold">Message Us</h2>
+            <form>
+                <div class="mb-[10px]">
+                    <label for="name" class="block mb-[5px]">Name:</label>
+                    <input type="text" id="name" name="name" class="border p-[8px] rounded w-[300px]" required>
+                </div>
+                <div class="mb-[10px]">
+                    <label for="email" class="block mb-[5px]">Email:</label>
+                    <input type="email" id="email" name="email" class="border p-[8px] rounded w-[300px]" required>
+                </div>
+                <div class="mb-[10px]">
+                    <label for="message" class="block mb-[5px]">Message:</label>
+                    <textarea id="message" name="message" class="border p-[8px] rounded w-[300px] h-[100px]"
+                        required></textarea>
+                </div>
+                <button type="button" onclick="validateForm()"
+                    class="bg-blue-500 text-white p-[10px] rounded hover:bg-blue-600">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer Content -->
+    <footer>
+        <p class="text-center p-[20px] bg-gray-200">© 2025 Dezux Predator. All rights reserved.</p>
+    </footer>
+    <!--eksternal js-->
+    <script src="/js/script.js"></script>
+</body>
+</html>
